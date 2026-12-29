@@ -4,6 +4,16 @@
 
 I’ve spent over a decade building iOS apps. At Xiamen Leelen Smart Technology Co., Ltd., I work on device setup, access control, and video intercoms.
 
+## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter#english) · Matter control on macOS
+
+> Turn off the light we just used, then check whether it’s off.
+
+I built a local MCP server in Swift using Apple’s `Matter.framework`. It lets Codex control Matter devices directly from a Mac over the local network.
+
+I tested it with a Matter over Thread light. Codex turned the light on and off, reading its state back after each command. Home Assistant, paired with the same light through Multi-Admin, recorded both changes.
+
+[Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Try the light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [ChatGPT setup guide](https://github.com/wangwayhome/swift-mcp-matter#connect-chatgpt)
+
 ## [RoomClimate](https://github.com/wangwayhome/RoomClimate) · SwiftUI + ESP32
 
 How long should a disconnected sensor keep showing a temperature? This iOS sample discovers an ESP32-C3 over Bonjour and plots SHT40 readings. Try **Demo → Pause** without hardware. After ten seconds the reading turns gray and the app marks it stale.
