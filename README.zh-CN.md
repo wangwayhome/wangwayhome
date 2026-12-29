@@ -4,6 +4,12 @@
 
 我在厦门立林智能科技有限公司做软件架构，开发 iOS 应用已有十多年。我的工作从手机端延伸到真实设备，涉及家庭配网、门禁和视频对讲。
 
+## [RoomClimate · 局域网温湿度计](https://github.com/wangwayhome/RoomClimate/blob/main/README.zh-CN.md)
+
+传感器掉线后，屏幕上的温度还能代表现在的室温吗？这个 SwiftUI 示例通过 Bonjour 发现 ESP32-C3，绘制 SHT40 的温湿度曲线。没有开发板也可以试。进入 Demo，点 **Pause**，十秒后读数会变灰并标为过期。
+
+[iOS 应用](https://github.com/wangwayhome/RoomClimate/tree/main/iOS) · [传感器固件](https://github.com/wangwayhome/RoomClimate/tree/main/Firmware/RoomNode) · [协议测试](https://github.com/wangwayhome/RoomClimate/tree/main/Tests)
+
 ## 灯换了房间，语音助手还能找对它吗？
 
 用户说“把刚才那盏灯关掉”，而那盏灯已经改名、换了房间，甚至重新配过网。沿用上一次对话里的设备信息，可能会关错灯。
