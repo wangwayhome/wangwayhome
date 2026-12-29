@@ -4,6 +4,16 @@
 
 我在厦门立林智能科技有限公司做软件架构，开发 iOS 应用已有十多年。我的工作从手机端延伸到真实设备，涉及家庭配网、门禁和视频对讲。
 
+## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter#中文) · 用 Swift 控制 Matter 设备
+
+> 关掉刚才那盏灯，再读一次开关状态。
+
+我用 Swift 和苹果的 `Matter.framework` 写了一个在 Mac 上运行的 MCP 服务，让 Codex 能通过局域网直接控制 Matter 设备。
+
+真机测试中，Codex 打开再关闭一盏 Matter over Thread 灯，每次操作后都读回了对应的开关状态。通过 Multi-Admin 配对到同一盏灯的 Home Assistant 也记录了这两次变化。
+
+[接入 Codex](https://github.com/wangwayhome/swift-mcp-matter#接入-codex) · [用自然语言开关灯](https://github.com/wangwayhome/swift-mcp-matter#用自然语言开关灯) · [ChatGPT 接入指南](https://github.com/wangwayhome/swift-mcp-matter#接入-chatgpt)
+
 ## [RoomClimate · 局域网温湿度计](https://github.com/wangwayhome/RoomClimate/blob/main/README.zh-CN.md)
 
 传感器掉线后，屏幕上的温度还能代表现在的室温吗？这个 SwiftUI 示例通过 Bonjour 发现 ESP32-C3，绘制 SHT40 的温湿度曲线。没有开发板也可以试。进入 Demo，点 **Pause**，十秒后读数会变灰并标为过期。
