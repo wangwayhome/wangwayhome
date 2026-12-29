@@ -4,6 +4,12 @@
 
 I’ve spent over a decade building iOS apps. At Xiamen Leelen Smart Technology Co., Ltd., I work on device setup, access control, and video intercoms.
 
+## [RoomClimate](https://github.com/wangwayhome/RoomClimate) · SwiftUI + ESP32
+
+How long should a disconnected sensor keep showing a temperature? This iOS sample discovers an ESP32-C3 over Bonjour and plots SHT40 readings. Try **Demo → Pause** without hardware. After ten seconds the reading turns gray and the app marks it stale.
+
+[Explore the iOS app](https://github.com/wangwayhome/RoomClimate/tree/main/iOS) · [Sensor firmware](https://github.com/wangwayhome/RoomClimate/tree/main/Firmware/RoomNode) · [Packet tests](https://github.com/wangwayhome/RoomClimate/tree/main/Tests)
+
 ## Can a voice assistant still find the right light after you move it?
 
 “Turn that light off” sounds simple. But what if someone renamed the light or paired it with a different gateway since the last conversation?
