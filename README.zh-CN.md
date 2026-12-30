@@ -12,7 +12,7 @@
 
 真机测试中，Codex 打开再关闭一盏 Matter over Thread 灯，每次操作后都读回了对应的开关状态。通过 Multi-Admin 配对到同一盏灯的 Home Assistant 也记录了这两次变化。
 
-[接入 Codex](https://github.com/wangwayhome/swift-mcp-matter#接入-codex) · [用自然语言开关灯](https://github.com/wangwayhome/swift-mcp-matter#用自然语言开关灯) · [ChatGPT 接入指南](https://github.com/wangwayhome/swift-mcp-matter#接入-chatgpt)
+[接入 Codex](https://github.com/wangwayhome/swift-mcp-matter#接入-codex) · [用自然语言开关灯](https://github.com/wangwayhome/swift-mcp-matter#用自然语言开关灯) · [真机验收记录](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate · 局域网温湿度计](https://github.com/wangwayhome/RoomClimate/blob/main/README.zh-CN.md)
 
