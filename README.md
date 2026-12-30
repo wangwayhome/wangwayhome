@@ -12,7 +12,7 @@ I built a local MCP server in Swift using Apple’s `Matter.framework`. It lets 
 
 I tested it with a Matter over Thread light. Codex turned the light on and off, reading its state back after each command. Home Assistant, paired with the same light through Multi-Admin, recorded both changes.
 
-[Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Try the light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [ChatGPT setup guide](https://github.com/wangwayhome/swift-mcp-matter#connect-chatgpt)
+[Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Try the light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [Hardware verification (Chinese)](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate](https://github.com/wangwayhome/RoomClimate) · SwiftUI + ESP32
 
