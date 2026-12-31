@@ -12,7 +12,9 @@ I built **Matter Desk** (v1.3.0), a native macOS app paired with a 36-tool local
 
 I verified it with a Matter over Thread light. Codex turned the light on and off and read its state back after each command, while Home Assistant—paired via Multi-Admin—recorded both changes.
 
-[Desktop screenshots](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.md) · [Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [Hardware verification (Chinese)](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
+A prebuilt macOS 15.4+ (`arm64`, unnotarized, with SHA-256 checksum) ZIP is now available on GitHub Releases.
+
+[Download v1.3.0 (macOS arm64)](https://github.com/wangwayhome/swift-mcp-matter/releases/tag/v1.3.0) · [40s demo video](https://youtu.be/FS0GKv1AeFU) · [Desktop screenshots](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.md) · [Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [Hardware verification (Chinese)](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate](https://github.com/wangwayhome/RoomClimate) · SwiftUI + ESP32
 
