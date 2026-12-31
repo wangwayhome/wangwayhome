@@ -4,15 +4,15 @@
 
 I’ve spent over a decade building iOS apps. At Xiamen Leelen Smart Technology Co., Ltd., I work on device setup, access control, and video intercoms.
 
-## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter#english) · Matter control on macOS
+## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter) · Matter Desk & MCP server on macOS
 
 > Turn off the light we just used, then check whether it’s off.
 
-I built a local MCP server in Swift using Apple’s `Matter.framework`. It lets Codex control Matter devices directly from a Mac over the local network.
+I built **Matter Desk** (v1.3.0), a native macOS app paired with a 36-tool local MCP server on Apple’s `Matter.framework`. Both share one local fabric, so you can inspect devices, control lights, replay and record multi-device sensor subscriptions, run stability tests, and set per-device MCP permissions while Codex or Cursor connects concurrently. Supports English, Simplified Chinese, and Japanese.
 
-I tested it with a Matter over Thread light. Codex turned the light on and off, reading its state back after each command. Home Assistant, paired with the same light through Multi-Admin, recorded both changes.
+I verified it with a Matter over Thread light. Codex turned the light on and off and read its state back after each command, while Home Assistant—paired via Multi-Admin—recorded both changes.
 
-[Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Try the light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [Hardware verification (Chinese)](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
+[Desktop screenshots](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.md) · [Connect Codex](https://github.com/wangwayhome/swift-mcp-matter#connect-codex) · [Light control example](https://github.com/wangwayhome/swift-mcp-matter#control-a-light-with-natural-language) · [Hardware verification (Chinese)](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate](https://github.com/wangwayhome/RoomClimate) · SwiftUI + ESP32
 

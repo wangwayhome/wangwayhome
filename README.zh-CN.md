@@ -4,15 +4,15 @@
 
 我在厦门立林智能科技有限公司做软件架构，开发 iOS 应用已有十多年。我的工作从手机端延伸到真实设备，涉及家庭配网、门禁和视频对讲。
 
-## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter#中文) · 用 Swift 控制 Matter 设备
+## [swift-mcp-matter](https://github.com/wangwayhome/swift-mcp-matter/blob/main/README.zh-CN.md) · macOS 原生 Matter 桌面端与 MCP 服务
 
 > 关掉刚才那盏灯，再读一次开关状态。
 
-我用 Swift 和苹果的 `Matter.framework` 写了一个在 Mac 上运行的 MCP 服务，让 Codex 能通过局域网直接控制 Matter 设备。
+基于苹果的 `Matter.framework`，我用 Swift 做了一个原生 macOS 桌面应用 **Matter Desk**（v1.3.0）和一套包含 36 个工具的本地 MCP 服务。两者共用同一个本机 Fabric：桌面端提供设备总览、灯光控制、多设备订阅回放与连续归档、稳定性测试，以及按设备细分的桌面与 MCP 权限管理，同时支持 Codex、Cursor 等多个客户端并发接入，界面支持英/中/日三语切换。
 
-真机测试中，Codex 打开再关闭一盏 Matter over Thread 灯，每次操作后都读回了对应的开关状态。通过 Multi-Admin 配对到同一盏灯的 Home Assistant 也记录了这两次变化。
+真机测试中，Codex 打开再关闭一盏 Matter over Thread 灯，每次操作后都读回了实际开关状态；通过 Multi-Admin 配对到同一盏灯的 Home Assistant 也记录了这两次变化。
 
-[接入 Codex](https://github.com/wangwayhome/swift-mcp-matter#接入-codex) · [用自然语言开关灯](https://github.com/wangwayhome/swift-mcp-matter#用自然语言开关灯) · [真机验收记录](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
+[桌面端截图](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.zh-CN.md) · [中文使用文档](https://github.com/wangwayhome/swift-mcp-matter/blob/main/README.zh-CN.md) · [真机验收记录](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate · 局域网温湿度计](https://github.com/wangwayhome/RoomClimate/blob/main/README.zh-CN.md)
 
