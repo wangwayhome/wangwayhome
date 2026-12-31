@@ -12,7 +12,9 @@
 
 真机测试中，Codex 打开再关闭一盏 Matter over Thread 灯，每次操作后都读回了实际开关状态；通过 Multi-Admin 配对到同一盏灯的 Home Assistant 也记录了这两次变化。
 
-[桌面端截图](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.zh-CN.md) · [中文使用文档](https://github.com/wangwayhome/swift-mcp-matter/blob/main/README.zh-CN.md) · [真机验收记录](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
+GitHub Releases 现已提供可直接下载的 macOS 15.4+（`arm64`、未公证、附 SHA-256 校验）预编译压缩包。
+
+[下载 v1.3.0（macOS arm64）](https://github.com/wangwayhome/swift-mcp-matter/releases/tag/v1.3.0) · [40 秒演示视频](https://youtu.be/FS0GKv1AeFU) · [桌面端截图](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/screenshots.zh-CN.md) · [中文使用文档](https://github.com/wangwayhome/swift-mcp-matter/blob/main/README.zh-CN.md) · [真机验收记录](https://github.com/wangwayhome/swift-mcp-matter/blob/main/docs/hardware-verification.md)
 
 ## [RoomClimate · 局域网温湿度计](https://github.com/wangwayhome/RoomClimate/blob/main/README.zh-CN.md)
 
